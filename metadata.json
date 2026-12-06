@@ -1,0 +1,6 @@
+{
+  "name": "Etalase White-Label SaaS",
+  "description": "Platform etalase produk digital multi-tenant white-label dengan portal Reseller dan Super Admin berbasis Google Apps Script.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
